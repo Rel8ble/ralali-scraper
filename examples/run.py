@@ -27,7 +27,7 @@ run_input = {
 }
 
 run = client.actor("rel8ble/ralali-scraper").call(run_input=run_input)
-items = list(client.dataset(run["defaultDatasetId"]).iterate_items())
+items = list(client.dataset(run.default_dataset_id).iterate_items())
 print(f"{len(items)} rows")
 
 with open("ralali-scraper.json", "w", encoding="utf-8") as f:
